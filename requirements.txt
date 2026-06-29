@@ -1,0 +1,6 @@
+flask
+pyswip
+joblib
+numpy
+pandas
+scikit-learn
